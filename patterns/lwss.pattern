@@ -1,0 +1,8 @@
+﻿NAME: 軽量級宇宙船
+TYPE: Spaceship
+CYCLE: 4
+PATTERN:
+01001
+10000
+10001
+11110

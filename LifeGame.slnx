@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LifeGame.vcxproj" Id="89ce00f3-ff76-491b-ac96-d08feab28624" />
+</Solution>

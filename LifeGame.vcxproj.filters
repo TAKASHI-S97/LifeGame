@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ソース ファイル">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="ヘッダー ファイル">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="リソース ファイル">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="リソース ファイル\patterns">
+      <UniqueIdentifier>{01f00a66-3a0d-4c73-bbb0-0f57c2cfc689}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ドキュメント ファイル">
+      <UniqueIdentifier>{cf0c2cf0-a659-4f4d-9fc3-394e86e8a444}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\App.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="src\D2DRenderer.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="src\LifeGame.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="src\main.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ctl\UpDownControl.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ctl\ListViewControl.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PatternLoader.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\App.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="src\D2DRenderer.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="src\LifeGame.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ctl\UpDownControl.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ctl\ListViewControl.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Pattern.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="src\PatternLoader.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Manifest Include="LifeGame.manifest" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="patterns\acorn.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\beacon.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\beehive.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\blinker.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\block.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\boat.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\clock.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\clock2.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\diehard.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\eater.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\galaxy.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\glider.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\gosper_glider_gun.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\hwss.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\lwss.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\mwss.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\pentadecathlon.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\pond.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\puffer_train.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\pulsar.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\ship.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="patterns\toad.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+    <None Include="README.md">
+      <Filter>ドキュメント ファイル</Filter>
+    </None>
+    <None Include="docs\architecture.md">
+      <Filter>ドキュメント ファイル</Filter>
+    </None>
+    <None Include="docs\pattern-format.md">
+      <Filter>ドキュメント ファイル</Filter>
+    </None>
+    <None Include="docs\specification.md">
+      <Filter>ドキュメント ファイル</Filter>
+    </None>
+    <None Include="docs\development-notes.md">
+      <Filter>ドキュメント ファイル</Filter>
+    </None>
+    <None Include="patterns\max.pattern">
+      <Filter>リソース ファイル\patterns</Filter>
+    </None>
+  </ItemGroup>
+</Project>

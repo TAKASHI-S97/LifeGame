@@ -1,0 +1,8 @@
+﻿NAME: 時計
+TYPE: Oscillator
+CYCLE: 2
+PATTERN:
+0100
+0011
+1100
+0010

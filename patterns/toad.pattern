@@ -1,0 +1,6 @@
+﻿NAME: ヒキガエル
+TYPE: Oscillator
+CYCLE: 2
+PATTERN:
+0111
+1110
